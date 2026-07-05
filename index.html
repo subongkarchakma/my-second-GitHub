@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Registration Form</title>
+</head>
+
+<body>
+    <!-- <a href="next.html">go to next page</a> -->
+<img style="display: block;margin: 0 auto;" src="photo/beach tour.jpg" alt="Beach Tour">
+
+    <h1>Tour Registration Form </h1>
+   <form>
+    <label for="name">Full Name:</label> <br>
+    <input type="text" id="name" required placeholder="Enter your name">
+    <br>
+    <label for="email">Email:</label> <br>
+    <input type="email" placeholder="Enter your email">
+    <br>
+    <label for="password">Password:</label> <br>
+    <input type="password" placeholder="Enter your password">
+    <br>
+    <label for="password">Confirm Password:</label> <br>
+    <input type="password" placeholder="Confirm your password">
+    <br>
+    <label for="birthdate">Date of Birth:</label> <br>
+    <input type="date" placeholder="Enter your date of birth">
+    <br>
+    <label for="gender">Gender:</label> <br>
+    <input type="radio" name="gender" >Male
+    <input type="radio" name="gender" > Female
+     <br><br>
+     <label for="hobbies">Destinations:</label> <br>
+     <input type="checkbox" name="hobbies"> Sajek Valley<br>
+     <input type="checkbox" name="hobbies"> Sundarbans<br>
+     <input type="checkbox" name="hobbies"> Cox's Bazar<br>
+     <input type="checkbox" name="hobbies"> Rangamati<br>
+     <br>
+     <label for="country">Country:</label> <br>
+     <select name="country" >
+        <option selected disabled >select your country</option>
+        <option >Bangladesh</option>
+        <option value="uk">United Kingdom</option>
+        <option >Australia</option>
+     </select> <br><br>
+     <label for="comments">Share your comments here:</label> <br>
+     <textarea name="comments" placeholder="Enter your comments"></textarea>
+     <br><br>
+     <button type="submit">Register now</button>
+   </form>
+
+</body>
+
+</html>

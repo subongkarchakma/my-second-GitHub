@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex layout</title>
+    <style>
+        div {
+            font-size: 2rem;
+        }
+
+        .box {
+            border: 3px solid green;
+            height: 100px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .user {
+
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .user-box {
+            border: 3px solid black;
+             height: 100px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- .container>.box*5{box -$} -->
+    <div class="container">
+        <div class="box">box -1</div>
+        <div class="box">box -2</div>
+        <div class="box">box 3</div>
+        <div class="box">box -4</div>
+        <div class="box">box -5</div>
+    </div>
+    <!-- .user>.user-box*5{box $} -->
+    <div class="user">
+        <div class="user-box">box 1</div>
+        <div class="user-box">box 2</div>
+        <div class="user-box">box 3</div>
+        <div class="user-box">box 4</div>
+        <div class="user-box">box 5</div>
+    </div>
+</body>
+
+</html>
